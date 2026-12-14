@@ -1,0 +1,9 @@
+/data/
+/results/
+__pycache__/
+*.pyc
+.venv/
+experiments/results/logs/
+experiments/results/obs/
+experiments/results/*.pkl
+.DS_Store

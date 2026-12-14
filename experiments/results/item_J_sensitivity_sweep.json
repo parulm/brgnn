@@ -1,0 +1,704 @@
+{
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 50,
+    "lambda_br": 2.0,
+    "n_permutations": 2000,
+    "baseline_configuration": "N=2000, k=5 (reported in item_BCFK_scaleup_full.json)"
+  },
+  "results": {
+    "N1000_k5": {
+      "num_genes": 1000,
+      "k_neighbors": 5,
+      "n_edges": 5012,
+      "build_time_sec": 2.7069528102874756,
+      "std": {
+        "mse_mean": 1.9861520131429036,
+        "mse_std": 0.02146785027136358,
+        "mse_values": [
+          2.0099809169769287,
+          1.9801541566848755,
+          1.9683209657669067
+        ],
+        "logic_mean": 1.4522748390833538,
+        "logic_std": 0.0491701750687849,
+        "logic_values": [
+          1.4071071147918701,
+          1.5046515464782715,
+          1.4450658559799194
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.14953271028037382,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.3644859813084112,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.14330218068535824,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.3757009345794392,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.17757009345794392,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.3794392523364486,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          }
+        ]
+      },
+      "br": {
+        "mse_mean": 1.9563234249750774,
+        "mse_std": 0.011637874418893919,
+        "mse_values": [
+          1.9429599046707153,
+          1.9642308950424194,
+          1.9617794752120972
+        ],
+        "logic_mean": 0.04611123477419218,
+        "logic_std": 0.007673229054592359,
+        "logic_values": [
+          0.03853225335478783,
+          0.053875360637903214,
+          0.04592609032988548
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.037383177570093455,
+                "empirical_p_ge_observed": 0.99
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.27102803738317754,
+                "empirical_p_ge_observed": 0.5575
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.4467289719626169,
+                "empirical_p_ge_observed": 0.659
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.09345794392523364,
+                "empirical_p_ge_observed": 0.53
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.27102803738317754,
+                "empirical_p_ge_observed": 0.575
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.41495327102803736,
+                "empirical_p_ge_observed": 0.995
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.09345794392523364,
+                "empirical_p_ge_observed": 0.53
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.27102803738317754,
+                "empirical_p_ge_observed": 0.575
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.41495327102803753,
+                "empirical_p_ge_observed": 0.995
+              }
+            }
+          }
+        ]
+      },
+      "paired_tests": {
+        "mse_br_vs_std": {
+          "t": -1.5872695730427013,
+          "p": 0.2533636772532157
+        },
+        "logic_br_vs_std": {
+          "t": -58.61958328428628,
+          "p": 0.00029088747243215935
+        }
+      }
+    },
+    "N3000_k5": {
+      "num_genes": 3000,
+      "k_neighbors": 5,
+      "n_edges": 15013,
+      "build_time_sec": 19.428149938583374,
+      "std": {
+        "mse_mean": 2.145144542058309,
+        "mse_std": 0.024407304513607533,
+        "mse_values": [
+          2.144941568374634,
+          2.1696527004241943,
+          2.1208393573760986
+        ],
+        "logic_mean": 1.9606508016586304,
+        "logic_std": 0.049538825047966376,
+        "logic_values": [
+          1.905902624130249,
+          1.9736696481704712,
+          2.002380132675171
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.0,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.18380062305295947,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.388785046728972,
+                "empirical_p_ge_observed": 0.9995
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.0,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.18691588785046725,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.39439252336448605,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.009345794392523364,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.18380062305295952,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.3906542056074766,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          }
+        ]
+      },
+      "br": {
+        "mse_mean": 1.9477419058481853,
+        "mse_std": 0.024723068322365226,
+        "mse_values": [
+          1.9478121995925903,
+          1.9724297523498535,
+          1.9229837656021118
+        ],
+        "logic_mean": 0.07529329011837642,
+        "logic_std": 0.005025866037565964,
+        "logic_values": [
+          0.07165296375751495,
+          0.0810275748372078,
+          0.0731993317604065
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.08411214953271028,
+                "empirical_p_ge_observed": 0.647
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.2772585669781932,
+                "empirical_p_ge_observed": 0.415
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.4373831775700935,
+                "empirical_p_ge_observed": 0.853
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.056074766355140186,
+                "empirical_p_ge_observed": 0.92
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.2897196261682243,
+                "empirical_p_ge_observed": 0.25
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4373831775700935,
+                "empirical_p_ge_observed": 0.875
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.06542056074766354,
+                "empirical_p_ge_observed": 0.85
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.26791277258566976,
+                "empirical_p_ge_observed": 0.63
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4485981308411215,
+                "empirical_p_ge_observed": 0.65
+              }
+            }
+          }
+        ]
+      },
+      "paired_tests": {
+        "mse_br_vs_std": {
+          "t": -865.4852382602228,
+          "p": 1.3349954959155168e-06
+        },
+        "logic_br_vs_std": {
+          "t": -68.19825243559947,
+          "p": 0.00021493813220183042
+        }
+      }
+    },
+    "N2000_k3": {
+      "num_genes": 2000,
+      "k_neighbors": 3,
+      "n_edges": 6013,
+      "build_time_sec": 10.663219928741455,
+      "std": {
+        "mse_mean": 2.1297810077667236,
+        "mse_std": 0.06771106269510274,
+        "mse_values": [
+          2.0535664558410645,
+          2.1527788639068604,
+          2.182997703552246
+        ],
+        "logic_mean": 1.7846782604853313,
+        "logic_std": 0.14002973041888056,
+        "logic_values": [
+          1.62328040599823,
+          1.856928825378418,
+          1.8738255500793457
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.21495327102803738,
+                "empirical_p_ge_observed": 0.996
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.41682242990654206,
+                "empirical_p_ge_observed": 0.989
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.0,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.19003115264797507,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4168224299065421,
+                "empirical_p_ge_observed": 0.995
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.17133956386292834,
+                "empirical_p_ge_observed": 1.0
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4112149532710281,
+                "empirical_p_ge_observed": 1.0
+              }
+            }
+          }
+        ]
+      },
+      "br": {
+        "mse_mean": 1.9314149618148804,
+        "mse_std": 0.0068545179999202725,
+        "mse_values": [
+          1.9369056224822998,
+          1.9237326383590698,
+          1.9336066246032715
+        ],
+        "logic_mean": 0.06732931981484096,
+        "logic_std": 0.00582543793645672,
+        "logic_values": [
+          0.06549669057130814,
+          0.07385070621967316,
+          0.06264056265354156
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.028037383177570093,
+                "empirical_p_ge_observed": 0.9975
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.2585669781931464,
+                "empirical_p_ge_observed": 0.745
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.4280373831775701,
+                "empirical_p_ge_observed": 0.9505
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.04672897196261682,
+                "empirical_p_ge_observed": 0.965
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.27102803738317754,
+                "empirical_p_ge_observed": 0.575
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4355140186915888,
+                "empirical_p_ge_observed": 0.895
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.24299065420560748,
+                "empirical_p_ge_observed": 0.9
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.4355140186915888,
+                "empirical_p_ge_observed": 0.895
+              }
+            }
+          }
+        ]
+      },
+      "paired_tests": {
+        "mse_br_vs_std": {
+          "t": -4.806239636973894,
+          "p": 0.040667662968834464
+        },
+        "logic_br_vs_std": {
+          "t": -21.414896179835097,
+          "p": 0.0021734536205596164
+        }
+      }
+    },
+    "N2000_k10": {
+      "num_genes": 2000,
+      "k_neighbors": 10,
+      "n_edges": 20012,
+      "build_time_sec": 9.086997985839844,
+      "std": {
+        "mse_mean": 1.9745498498280842,
+        "mse_std": 0.007057292396549708,
+        "mse_values": [
+          1.9798251390457153,
+          1.977291226387024,
+          1.9665331840515137
+        ],
+        "logic_mean": 1.4388658205668132,
+        "logic_std": 0.09668783588764086,
+        "logic_values": [
+          1.3272640705108643,
+          1.497373104095459,
+          1.4919602870941162
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.21495327102803738,
+                "empirical_p_ge_observed": 0.996
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.4224299065420561,
+                "empirical_p_ge_observed": 0.9785
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.028037383177570093,
+                "empirical_p_ge_observed": 0.995
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.21806853582554517,
+                "empirical_p_ge_observed": 0.995
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.42056074766355145,
+                "empirical_p_ge_observed": 0.995
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.018691588785046728,
+                "empirical_p_ge_observed": 1.0
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.21183800623052956,
+                "empirical_p_ge_observed": 0.995
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.41682242990654206,
+                "empirical_p_ge_observed": 0.995
+              }
+            }
+          }
+        ]
+      },
+      "br": {
+        "mse_mean": 1.948932369550069,
+        "mse_std": 0.004278109185032389,
+        "mse_values": [
+          1.9531817436218262,
+          1.9446260929107666,
+          1.9489892721176147
+        ],
+        "logic_mean": 0.06515445311864217,
+        "logic_std": 0.005423572464011994,
+        "logic_values": [
+          0.0650087371468544,
+          0.0706494152545929,
+          0.05980520695447922
+        ],
+        "crispr_by_seed": [
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09043925233644859,
+                "observed": 0.07476635514018691,
+                "empirical_p_ge_observed": 0.7645
+              },
+              "3": {
+                "null_mean": 0.2728333333333333,
+                "observed": 0.2928348909657321,
+                "empirical_p_ge_observed": 0.175
+              },
+              "5": {
+                "null_mean": 0.4543728971962617,
+                "observed": 0.4560747663551402,
+                "empirical_p_ge_observed": 0.472
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.08411214953271028,
+                "empirical_p_ge_observed": 0.68
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.28348909657320875,
+                "empirical_p_ge_observed": 0.32
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.46915887850467286,
+                "empirical_p_ge_observed": 0.23
+              }
+            }
+          },
+          {
+            "n_cell_lines": 107,
+            "per_k": {
+              "1": {
+                "null_mean": 0.09299065420560748,
+                "observed": 0.08411214953271028,
+                "empirical_p_ge_observed": 0.68
+              },
+              "3": {
+                "null_mean": 0.2735514018691589,
+                "observed": 0.2741433021806854,
+                "empirical_p_ge_observed": 0.48
+              },
+              "5": {
+                "null_mean": 0.45550467289719626,
+                "observed": 0.45981308411214955,
+                "empirical_p_ge_observed": 0.415
+              }
+            }
+          }
+        ]
+      },
+      "paired_tests": {
+        "mse_br_vs_std": {
+          "t": -5.828570186475824,
+          "p": 0.028196749815102458
+        },
+        "logic_br_vs_std": {
+          "t": -24.640532051983737,
+          "p": 0.001642965766284125
+        }
+      }
+    }
+  },
+  "wall_time_sec": 10511.491406679153
+}

@@ -1,0 +1,115 @@
+{
+  "margin_definition": "primary: 0.05 absolute MSE (lambda-selection margin); secondary: 15% relative to Standard GCN's own mean MSE",
+  "per_tissue": {
+    "Lung": {
+      "n": 5,
+      "mean_diff": -0.015007781982421874,
+      "sd_diff": 0.03414904168517395,
+      "margin": 0.05,
+      "t": -4.256688106193365,
+      "p_one_sided": 0.006544045847303412,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Lymphoid": {
+      "n": 5,
+      "mean_diff": -0.05514822006225586,
+      "sd_diff": 0.04464242624229031,
+      "margin": 0.05,
+      "t": -5.266706753262899,
+      "p_one_sided": 0.0031130262753274653,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Esophagus/Stomach": {
+      "n": 5,
+      "mean_diff": 0.01996450424194336,
+      "sd_diff": 0.011016540186902632,
+      "margin": 0.05,
+      "t": -6.096415854114365,
+      "p_one_sided": 0.001830952719844767,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Breast": {
+      "n": 5,
+      "mean_diff": -0.03874611854553223,
+      "sd_diff": 0.05635466268912384,
+      "margin": 0.05,
+      "t": -3.521312067854204,
+      "p_one_sided": 0.012210559525643946,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Bowel": {
+      "n": 5,
+      "mean_diff": -0.04752559661865234,
+      "sd_diff": 0.07625314602742705,
+      "margin": 0.05,
+      "t": -2.8598670998714275,
+      "p_one_sided": 0.022967823053546426,
+      "non_inferior_at_alpha_0.05": true
+    }
+  },
+  "per_tissue_relative_margin": {
+    "Lung": {
+      "n": 5,
+      "mean_diff": -0.015007781982421874,
+      "sd_diff": 0.03414904168517395,
+      "margin": 0.34227002620697017,
+      "t": -23.394432948625283,
+      "p_one_sided": 9.894627545336663e-06,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Lymphoid": {
+      "n": 5,
+      "mean_diff": -0.05514822006225586,
+      "sd_diff": 0.04464242624229031,
+      "margin": 0.6309755945205687,
+      "t": -34.36684829946076,
+      "p_one_sided": 2.138528309062605e-06,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Esophagus/Stomach": {
+      "n": 5,
+      "mean_diff": 0.01996450424194336,
+      "sd_diff": 0.011016540186902632,
+      "margin": 0.2827384829521179,
+      "t": -53.33620802405793,
+      "p_one_sided": 3.6984148816855144e-07,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Breast": {
+      "n": 5,
+      "mean_diff": -0.03874611854553223,
+      "sd_diff": 0.05635466268912384,
+      "margin": 0.4307517886161804,
+      "t": -18.628968493676858,
+      "p_one_sided": 2.443818146190828e-05,
+      "non_inferior_at_alpha_0.05": true
+    },
+    "Bowel": {
+      "n": 5,
+      "mean_diff": -0.04752559661865234,
+      "sd_diff": 0.07625314602742705,
+      "margin": 0.43283774614334103,
+      "t": -14.08630521196467,
+      "p_one_sided": 7.370221306429615e-05,
+      "non_inferior_at_alpha_0.05": true
+    }
+  },
+  "pooled": {
+    "n": 25,
+    "mean_diff": -0.02729264259338379,
+    "sd_diff": 0.05306703628677452,
+    "margin": 0.05,
+    "t": -7.282547509879201,
+    "p_one_sided": 7.985643656340746e-08,
+    "non_inferior_at_alpha_0.05": true
+  },
+  "pooled_relative_margin": {
+    "n": 25,
+    "mean_diff": -0.02729264259338379,
+    "sd_diff": 0.05306703628677452,
+    "margin": 0.42391472768783567,
+    "t": -42.512961138708846,
+    "p_one_sided": 2.0806460281569033e-24,
+    "non_inferior_at_alpha_0.05": true
+  }
+}

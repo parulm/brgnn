@@ -1,0 +1,99 @@
+{
+  "protocol": {
+    "min_std_floor": 0.02,
+    "accuracy_margin": 0.05,
+    "lambda_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "selection_seed": 123,
+    "train_inner_n": 444,
+    "val_inner_n": 112,
+    "outer_test_n": 140
+  },
+  "sweep": [
+    {
+      "lambda": 0.0,
+      "val_mse": 2.6967217922210693,
+      "val_logic": 2.701188325881958,
+      "val_min_node_std": 0.05782540515065193
+    },
+    {
+      "lambda": 0.05,
+      "val_mse": 2.688567876815796,
+      "val_logic": 0.5066826343536377,
+      "val_min_node_std": 0.026466237381100655
+    },
+    {
+      "lambda": 0.1,
+      "val_mse": 2.691662073135376,
+      "val_logic": 0.3643472194671631,
+      "val_min_node_std": 0.02470601722598076
+    },
+    {
+      "lambda": 0.2,
+      "val_mse": 2.691708564758301,
+      "val_logic": 0.1853533238172531,
+      "val_min_node_std": 0.0207934882491827
+    },
+    {
+      "lambda": 0.3,
+      "val_mse": 2.693013906478882,
+      "val_logic": 0.10770609974861145,
+      "val_min_node_std": 0.018138790503144264
+    },
+    {
+      "lambda": 0.5,
+      "val_mse": 2.6942784786224365,
+      "val_logic": 0.03918761759996414,
+      "val_min_node_std": 0.015590925700962543
+    },
+    {
+      "lambda": 0.75,
+      "val_mse": 2.689497232437134,
+      "val_logic": 0.01826203428208828,
+      "val_min_node_std": 0.01272632647305727
+    },
+    {
+      "lambda": 1.0,
+      "val_mse": 2.6932013034820557,
+      "val_logic": 0.010661701671779156,
+      "val_min_node_std": 0.01094797346740961
+    },
+    {
+      "lambda": 1.5,
+      "val_mse": 2.6919286251068115,
+      "val_logic": 0.006001220550388098,
+      "val_min_node_std": 0.008587634190917015
+    },
+    {
+      "lambda": 2.0,
+      "val_mse": 2.692091703414917,
+      "val_logic": 0.0044702766463160515,
+      "val_min_node_std": 0.007242396008223295
+    }
+  ],
+  "lambda0_val_mse": 2.6967217922210693,
+  "accuracy_threshold": 2.746721792221069,
+  "feasible_lambdas": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "selected_lambda": 0.2,
+  "selected_lambda_val_stats": {
+    "lambda": 0.2,
+    "val_mse": 2.691708564758301,
+    "val_logic": 0.1853533238172531,
+    "val_min_node_std": 0.0207934882491827
+  }
+}

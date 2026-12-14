@@ -1,0 +1,109 @@
+{
+  "protocol": {
+    "min_std_floor": 0.02,
+    "accuracy_margin": 0.05,
+    "lambda_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      2.0,
+      5.0
+    ],
+    "selection_seed": 123,
+    "epochs": 50,
+    "train_inner_n": 444,
+    "val_inner_n": 112,
+    "outer_test_n": 140,
+    "note": "No CRISPR data used in this selection."
+  },
+  "sweep": [
+    {
+      "lambda": 0.0,
+      "val_mse": 2.288931369781494,
+      "val_logic": 1.707910418510437,
+      "val_min_anchor_std": 0.3450283110141754
+    },
+    {
+      "lambda": 0.05,
+      "val_mse": 2.199512481689453,
+      "val_logic": 0.9428038597106934,
+      "val_min_anchor_std": 0.27646899223327637
+    },
+    {
+      "lambda": 0.1,
+      "val_mse": 2.1550939083099365,
+      "val_logic": 0.6531369090080261,
+      "val_min_anchor_std": 0.22751052677631378
+    },
+    {
+      "lambda": 0.2,
+      "val_mse": 2.0875401496887207,
+      "val_logic": 0.4258563816547394,
+      "val_min_anchor_std": 0.1802586317062378
+    },
+    {
+      "lambda": 0.3,
+      "val_mse": 2.0408992767333984,
+      "val_logic": 0.32798030972480774,
+      "val_min_anchor_std": 0.15210029482841492
+    },
+    {
+      "lambda": 0.5,
+      "val_mse": 2.0127689838409424,
+      "val_logic": 0.23038217425346375,
+      "val_min_anchor_std": 0.1259658932685852
+    },
+    {
+      "lambda": 0.75,
+      "val_mse": 1.993213176727295,
+      "val_logic": 0.17406760156154633,
+      "val_min_anchor_std": 0.10759305953979492
+    },
+    {
+      "lambda": 1.0,
+      "val_mse": 1.9719295501708984,
+      "val_logic": 0.14420706033706665,
+      "val_min_anchor_std": 0.08248960226774216
+    },
+    {
+      "lambda": 2.0,
+      "val_mse": 2.200617790222168,
+      "val_logic": 0.06566603481769562,
+      "val_min_anchor_std": 0.026833415031433105
+    },
+    {
+      "lambda": 5.0,
+      "val_mse": 2.278048515319824,
+      "val_logic": 0.02948237769305706,
+      "val_min_anchor_std": 0.011947737075388432
+    }
+  ],
+  "lambda0_val_mse": 2.288931369781494,
+  "accuracy_threshold": 2.338931369781494,
+  "margin_used": "strict_absolute",
+  "relaxed_relative_margin": 0.15,
+  "feasible_lambdas": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0,
+    2.0
+  ],
+  "selected_lambda": 2.0,
+  "selected_lambda_val_stats": {
+    "lambda": 2.0,
+    "val_mse": 2.200617790222168,
+    "val_logic": 0.06566603481769562,
+    "val_min_anchor_std": 0.026833415031433105
+  },
+  "wall_time_sec": 743.7078430652618
+}
